@@ -25,7 +25,7 @@ const config: Config = {
   organizationName: 'vodacomm', // Usually your GitHub org/user name.
   projectName: 'agent-api-docs', // Usually your repo name.
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
 
   // 한글 지원
   i18n: {

@@ -1,0 +1,63 @@
+---
+id: get-status
+title: "상태 조회"
+description: "현재 재생 상태와 콘텐츠 정보를 조회합니다."
+sidebar_label: "상태 조회"
+hide_title: true
+hide_table_of_contents: true
+api: eJytld9OG0cUxl9ldHLT0o1tUCJFe1UnuJVVBNSYSBUgMqwn9ob9l5kximWt5AZT0TgXRDWpS21KVKcoFZVccCJXJC/kHb9DNbuLvdhFoWqvvJ6d+b4z5/zO2TJwnGegroBj4NIG1jZhTYEcYRrVHa7bFqgwaFTF4QkShydiu4XE9reD7ab4qYLEh8ZgZ0/0jpA42vfOut7r90i86gwOng/233i1Xa/WjoECtkMollLpHKiQJ3yJY15koAAlzLEtRhioZZhJJOTPZevALFRFovpn/+wtKKDZFicWl/ux4xi65uvHHzF5qAxMKxATyydecgioYG88Ihr3HR8XdUpy8sKMY07kbR0qQ+R6EEewPDrLONWtPFwnKaAAsYrmRTaDY4zbjkNyoICDi4zkpCN5gk3HkOoX+1wFtCKlxOL3Rnf7VxG0X4hWL1KT9CxEjbb0HLGnY6ZzS3rlikFJIi66xUme0AkbcVQVp92hTa3Z71TRJ6K7+2lUf3om4Srg2Ey/puxY9M2q+KsxKXvrtusqwHXu3yEAJxNSI+8x3DisWyTz4wmN5iCagumZRDR06Sldb/8TkN7TrveugkS16Z1WkWi0vdeN/xNIvy80O0dAAZMwhvNXIFpkHydEtF54tbeTcBJKbXqZw2DJDb0/rvzjnvfLCRIf6t4PUeX0/P3kXHp2PZP6ejm1lAUF5hey618sLM9LGtPz2VRmPjm3nspkFjKgwOJc8pu7yXtfhQuXIhqXckcJuW543pu6qDXFceVSJ4jDhvf7ubfXROKgLk7/EIc7wbCCKGspmZARagESJuEFO5xifkPzAqgQHxaOEbpFqBynZShSA1QocO6o8bhha9go2IyrdxJ3EnHs6BMxe6+a4vwE9TtNr9MMAQNXGRMqSxH3ahVx3hbP2oOdCho0evLpWQ8U2MJUxxtGQI9UCMB+iIuG7IthdBNyyTyxeL9TQaLWHrz8/mLKDLWR+PW9+O65zM+aArr10PaLE+bw/mfJWeRLoExqKYuSi2kZDKEsUJ+OJWKJCc/IKa9eF8eVQbWHxNMT0ep6tV1xXBkOjaOmeNkdSg/rGFu1Vq0bN1C/1/HOeuHHadW6iaam7mJG0HJmbmpKRQ+urM2DYHM4OG5mSw7xD4y3drhPtHrit5bcEQ4177Qqp2argoJXyHu3O9ivioP6qhUOC6z5NbCwKRPV73XE7hESxxXx856E1cS64eNNsKFRzAqfb9k5rNmmGdPs2KbfqYauEcnmSGaR2g7VCce05LPs2Iyb2IrsuPQ9Hc98eTTG/us3P2xPTp7wuGNg3ZIB+yCXw64Zjrs1JSRyBcrlDczIMjVcVy4/LhJaAnVlbQSw/OcqUCA4R6jfZpukJDnVNOJwn3SjKJ0nprDkc9i+X6ay4Lp/A7qypHU=
+sidebar_class_name: "get api-method"
+info_path: docs/api/v-ad-agent-rest-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"상태 조회"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/status"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+현재 재생 상태와 콘텐츠 정보를 조회합니다.
+
+<ParamsDetails
+  parameters={undefined}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"상태 조회 성공","content":{"application/json":{"schema":{"type":"object","required":["state"],"properties":{"state":{"type":"string","description":"현재 재생 상태","enum":["playing","stopped","paused"],"example":"playing"},"currentContent":{"type":"string","description":"현재 재생 중인 콘텐츠 ID","example":"video1.mp4"},"duration":{"type":"integer","description":"전체 재생 시간 (초)","example":120},"position":{"type":"integer","description":"현재 재생 위치 (초)","example":45}},"title":"StatusResponse"},"example":{"state":"playing","currentContent":"video1.mp4","duration":120,"position":45}}}},"500":{"description":"내부 서버 오류","content":{"application/json":{"schema":{"type":"object","required":["status","code","message"],"properties":{"status":{"type":"string","description":"응답 상태","enum":["error"],"example":"error"},"code":{"type":"string","description":"에러 코드","enum":["INVALID_REQUEST","NOT_FOUND","INTERNAL_ERROR","PLAYBACK_ERROR"],"example":"INVALID_REQUEST"},"message":{"type":"string","description":"에러 메시지","example":"잘못된 요청입니다"}},"title":"ErrorResponse"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

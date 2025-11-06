@@ -1,0 +1,63 @@
+---
+id: get-playlist
+title: "플레이리스트 조회"
+description: "현재 설정된 플레이리스트를 조회합니다."
+sidebar_label: "플레이리스트 조회"
+hide_title: true
+hide_table_of_contents: true
+api: eJytlt9PG0cQx/+V1eSlpRdjUCOlfqoT3MoqItSBSBWgZDkv+JL7lbs1imWd5ISjcmMeiGoSKz1TozqhIFdygUSWkvxD3r3/od27w2djaFK1T7bXu5+ZnfnOzJaB4nUbUktgqrikKjaFFQnyxJYtxaSKoUMK/IbL9zqIu23e2mU7HvLr26xV5c1T9rrDn7b9pz326j3i+13/5ba/e8hqVVZrJ0ACwyQWFpRsHlKwTuj8mREJLGKbhm4TG1JlmE4mxcc5u2NmIhuIu3/2T96ABLKhU6JTcRabpqrIgbXJ+7YAlMGWC0TD4hstmQRSYKzeJ3Jo/WFRsUhe3FyhRLPFtU1LOEyV0KdwOT6LLQuXYCw4Fzi56/Lmqb/lIXZ0yPabII2xLvQjukw2DxLoWCPCVjGMn4illSfWuJfxoZhuU0vR18dc5R8a/tYO77VQ/6TFvRbKzoAE5BHWTFUc21DyxJhKaOaX4EQe/AtmEAJ3BOjXXbbvsaPf+VYD8cZjvvkYTQn24FoxX9EpWSfWPxnY6/DNJuI1r9910Wf8tPr5sLWp6aRzFqVPwEawqsddbwTjOBJQhQYXOJNrlhINxB+qYZhD9FXDUAnWx+is22AnbwYev+iwt5VhI9QqEkcCu1BcW1PJJwD5Vt2vb18OXMOqTS7yPBdVmYj6YPdA20sj+hkWwFn+L8nhcAqnppODuE850gXI6Y8jp0eQX8XEaWflLOwiakNBi+4sbn3tovbBnpyytxXEXY8du4g32uxV4/9qGTbFtGgHtLyoU43YNl4n4+UZbfx4HTWfsdobxDcf+5uBHvWiJgwRyzKCqo+rKlxyItsfJ7/YYb92EP9QZz8Pk7Nzd9Kz2Zm7ucz3i5nbCyDB3K2Fu9/cWpwTXSE7t5DJzaVn72ZyuVs5kGB+Nv3DjfTN76KFEY/Oo5w4IJ/qHjus85rHD0ZUDXyvwY7eiZHDX9b58R98byscLjCs9YwISCz0UBIaoQUjmjoggYlpAVIwacYDyCbWBrHCKihaKqSgQKmZmpxUDRmrBcOmqevJ68lJbCrjBb7v8Xcd1O96rOtFEgOh/RFQWUCcyyn8XVuMjK0K8hu9cHiABBvYUvCqGupHEEJpr+GiSv8+NPBuDJdeJzrtdyuI19r+858Qbz/jzV7MRvy39/zHbRGhFQkUfc0I0hNF8c4X6RkUIFAuc3sBpeezwhli2SF9KpFMJMdsDp1i9To/qPhuD/EnHTENalV+UBn0rJbHn58O0INMJpb1Zf3KFdTvddlJD4kXxsnpsn4VTUzcwDZBi7nZiYkUundpbu6Fm2+GZX11oWSS4MD54o728WaPv26KHdGzhh27vOXyZgWFfyH2turvuvxlfVmP2gWWgxxE7avf6/JqC/GDCv9lR8hVw4oaCJxgVbawXfh6w8hj2dC0hGwkHgS1qioyEeqMMfOWYVoKodgqBWo2DZtqWB/acen753wWynFT+w+PtahOKXlERZkouvA70HM5Kp/RR2IozSUol1exTRYt1XHE8sMisUqQWlqJlSx+ORIUCA5a+lIZHpCSEKwsE5MGkleLwRPrfEMWQh1U8reZBXCcvwCnLGKc
+sidebar_class_name: "get api-method"
+info_path: docs/api/v-ad-agent-rest-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"플레이리스트 조회"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"get"}
+  path={"/playlist"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+현재 설정된 플레이리스트를 조회합니다.
+
+<ParamsDetails
+  parameters={undefined}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"플레이리스트 조회 성공","content":{"application/json":{"schema":{"type":"object","required":["items"],"properties":{"items":{"type":"array","description":"플레이리스트 아이템 목록","items":{"type":"object","required":["contentId","name","duration","order"],"properties":{"contentId":{"type":"string","description":"콘텐츠 고유 ID","example":"video1.mp4"},"name":{"type":"string","description":"콘텐츠 이름","example":"프로모션 영상 1"},"duration":{"type":"integer","description":"콘텐츠 재생 시간 (초)","example":120},"order":{"type":"integer","description":"재생 순서","example":1}},"title":"PlaylistItem"}},"loop":{"type":"boolean","description":"반복 재생 여부","example":true},"shuffle":{"type":"boolean","description":"셔플 재생 여부","example":false}},"title":"PlaylistResponse"},"example":{"items":[{"contentId":"video1.mp4","name":"프로모션 영상 1","duration":120,"order":1},{"contentId":"video2.mp4","name":"프로모션 영상 2","duration":90,"order":2}],"loop":true,"shuffle":false}}}},"500":{"description":"내부 서버 오류","content":{"application/json":{"schema":{"type":"object","required":["status","code","message"],"properties":{"status":{"type":"string","description":"응답 상태","enum":["error"],"example":"error"},"code":{"type":"string","description":"에러 코드","enum":["INVALID_REQUEST","NOT_FOUND","INTERNAL_ERROR","PLAYBACK_ERROR"],"example":"INVALID_REQUEST"},"message":{"type":"string","description":"에러 메시지","example":"잘못된 요청입니다"}},"title":"ErrorResponse"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      

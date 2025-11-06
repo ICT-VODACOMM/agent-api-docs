@@ -1,0 +1,63 @@
+---
+id: stop-playback
+title: "재생 중지"
+description: "현재 재생 중인 콘텐츠를 중지합니다."
+sidebar_label: "재생 중지"
+hide_title: true
+hide_table_of_contents: true
+api: eJztVt9rG0cQ/leWyZt7kdTSQrinKrEKokZ2FTkQbOOsTxvr4tPdZXdlIsSBGsvBjfrgUDkVqeSqVKlJUUG1nSBw8g95V/9Du3tn/bJDSmmf2iet9ma/b3bmm5mtAMebDMwV8B1c3sDWFqwZkCfMorbPbc8FE4bNmjzsIXnYkzttJLvPZHuA5LvmcHdfDjri5Vu9d1QdHrwS9T1R78bAAM8nFCuAdB5MYNzzly4IDKCE+Z7LCAOzAp8kEupnmnOC7KiKZO3385PXYIDluZy4XNlj33dsS1PEHzB1qALMKpAiVite9gmY4G08IBbXjA9LNiV5dVPGMS8xMPSCqPv6VLnL7dCh6PsYhXFqu5swGxfZfibqr5Hc+Xq40wIDiFsqavySZRGmCAilHlUE5BEu+o7Gij4GF/QfpolCMUujEhbaq+j6JA8G+LjE9KLk5zEn+WnuixNBYAC3ud67yEo2SolybHRiHIuJS0Vuj1iDQOF9enUWm+LXM7HfQvJFQx7/9o9n0PLyBAwoEsbw5r+QyisSGG4FEfeHkb/fFz/2kHzXEN9NIqczd5IL6fn1bOqr5dTtHBiQWcytf7G4nJkHA9KZXCqbSS6sp7LZxSwYsLSQvHszeevLaGPKo1moYByQv+qeeNWQ9ZY8qsIk8Gz65OFuWOBTCkqpgIzlo9Xw2VVqEI9PxRtVzC1xXEOy2RUvm/8r4j+hCO0AL3hqFvge47pV8QKYEFdtRHUVQrcJVZOoAiXqgAkFzn0zHnc8CzsFj3HzRuJGIo59+5LL4qeWPOuh835L9FuRviAwZoAqCiR4P4o868qn3eFuFQ2bA7V6OgADtjG18YYTikchhLq+j0sO//PQyLtLcMlN4vLzfhXJenf4/JuLuTnCRvLnt/LJtyo8awbY7n1P5yYK4Z2PkvNIQ6Bs6nYOJZfSyhlCWYj+cSwRS1zinDglGg01kmsDJB/3ZPtU1Pf0JI2GSacln5+OoEdpjK26q+61a+h80BcnAyQ7B+LkdNW9jubmbmJG0HJ2YW7ORPfem5t7ofGtsKav58o+0QdmKzuyk+2B/KWtLKJHhjiuyU5Ntqso/ITEm73hQU2+aKy6Ua/Als6Bi4sqUOeDvtzrIHlUlT/sK60Wse1odRPsWBSzwufbXh5bXrEYs7zYli5Ux7aIkuYYZol6PrUJx7SspaxEWsTuhMXUi2Q28pVxF/t7z6WoJjl5xOO+g21XuanlW4kqZUUPXFXnoQpXoFLZwIwsUycI1PbDEqFlMFfWxqJV/wIDCgTnCdWltUXKSpuWRXyu1e2UFO+lxqs0OarYpUXVQ4I/AD2zCIU=
+sidebar_class_name: "post api-method"
+info_path: docs/api/v-ad-agent-rest-api
+custom_edit_url: null
+---
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+
+<Heading
+  as={"h1"}
+  className={"openapi__heading"}
+  children={"재생 중지"}
+>
+</Heading>
+
+<MethodEndpoint
+  method={"post"}
+  path={"/stop"}
+  context={"endpoint"}
+>
+  
+</MethodEndpoint>
+
+
+
+현재 재생 중인 콘텐츠를 중지합니다.
+
+<ParamsDetails
+  parameters={undefined}
+>
+  
+</ParamsDetails>
+
+<RequestSchema
+  title={"Body"}
+  body={undefined}
+>
+  
+</RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{"200":{"description":"재생 중지 성공","content":{"application/json":{"schema":{"type":"object","required":["status","state"],"properties":{"status":{"type":"string","description":"응답 상태","enum":["success","error"],"example":"success"},"state":{"type":"string","description":"재생 상태","enum":["playing","stopped","paused","updated"],"example":"playing"}},"title":"PlaybackResponse"},"example":{"status":"success","state":"stopped"}}}},"400":{"description":"잘못된 요청","content":{"application/json":{"schema":{"type":"object","required":["status","code","message"],"properties":{"status":{"type":"string","description":"응답 상태","enum":["error"],"example":"error"},"code":{"type":"string","description":"에러 코드","enum":["INVALID_REQUEST","NOT_FOUND","INTERNAL_ERROR","PLAYBACK_ERROR"],"example":"INVALID_REQUEST"},"message":{"type":"string","description":"에러 메시지","example":"잘못된 요청입니다"}},"title":"ErrorResponse"}}}},"500":{"description":"내부 서버 오류","content":{"application/json":{"schema":{"type":"object","required":["status","code","message"],"properties":{"status":{"type":"string","description":"응답 상태","enum":["error"],"example":"error"},"code":{"type":"string","description":"에러 코드","enum":["INVALID_REQUEST","NOT_FOUND","INTERNAL_ERROR","PLAYBACK_ERROR"],"example":"INVALID_REQUEST"},"message":{"type":"string","description":"에러 메시지","example":"잘못된 요청입니다"}},"title":"ErrorResponse"}}}}}}
+>
+  
+</StatusCodes>
+
+
+      
